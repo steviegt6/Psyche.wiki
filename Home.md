@@ -12,6 +12,6 @@ Psyche has the express goal of enforcing good, healthy, and useful OOP practices
 The EventBus model produces a way for objects (components) to communicate with one another in easy, manageable ways.
 
 ## Dependency Injection
-* *Main article: [Dependency Injection](dependency-injection)*
+* *Main article: [Dependency Injection](dependency-injection).*
 ----
 Dependency injection is a core OOP concept that dictates that logic should be written into "dependencies". In other words, it means that when you have a complex structure such as a large class, the logic in that class should be offloaded to individual objects that you can implement yourself.
