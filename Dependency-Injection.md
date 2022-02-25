@@ -40,7 +40,7 @@ dependencyInjector.listen((context) -> {
 });
 ```
 
-In this example, we check whether `context.id` equals `'psyche:example'`. We must call `toString` to compare `id` to a string, as `id` is a custom `Identifier` class used by _Psyche_.
+In this example, we check whether `context.id` equals `'psyche:example'`. We must call `toString` to compare `id` to a string, as `id` is a custom [`Identifier`](identifier) class used by _Psyche_.
 
 We set `value` to our cooler class in order to use that as the dependency.
 
