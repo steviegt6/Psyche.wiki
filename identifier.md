@@ -19,3 +19,15 @@ id2 == "mod:one" //> false
 id1.toString() == "mod:one" //> true
 id2.toString() == "mod:one" //> false
 ```
+
+Alternatively, you can also parse a string into an Identifier using the `parse` method:
+```haxe
+var id:Identifier = Identifier.parse("mod:one");
+
+// if you want safety while parsing, you tryParse
+var result:ParseResult<Identifier> = Identifier.tryParse(yourString);
+if (result.successful)
+{
+    // use result.value now
+}
+```
