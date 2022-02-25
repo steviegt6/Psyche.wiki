@@ -14,6 +14,8 @@ var id2:Identifier = new Identifier("mod", "two");
 
 id1 == id2 //> false
 id1 == id1 //> true
-id1 == "mod:one" //> true
+id1 == "mod:one" //> false
 id2 == "mod:one" //> false
+id1.toString() == "mod:one" //> true
+id2.toString() == "mod:one" //> false
 ```
